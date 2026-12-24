@@ -1,4 +1,4 @@
-<h2><img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px"> Hi there, this is Mayuresh's GitHub.</h2>
+<h2><img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px"> Hi there, this is Anirudh's GitHub.</h2>
 
 
 [![Anirudh's (AnirudhKewat) github stats](https://github-readme-stats.vercel.app/api?username=AnirudhKewat&show_icons=true&theme=transparent)](https://github.com/AnirudhKewat)
